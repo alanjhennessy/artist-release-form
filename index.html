@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Artist Release Metadata Form</title>
+<title>Crashed Music Group · Client Intake</title>
 <meta name="claude:search" content="A two-step release metadata form for music artists. Enter release details, then add as many tracks as needed and submit. Fuchsia, navy-green and violet label-style design; also called a music ingestion or delivery form.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap">
 <style>
@@ -23,25 +23,34 @@ input:focus,select:focus{outline:3px solid #6B3350;outline-offset:1px;border-col
 .btn:disabled{background:#c9d1cf;border-color:#c9d1cf;color:#5b6b66;cursor:not-allowed;opacity:1}.btn:hover:not(:disabled){background:#26313A;border-color:#26313A}
 .ghost{background:transparent;color:#26313A;border:1px solid #26313A}.ghost:hover{background:#26313A;color:#fff}
 .x{background:none;border:0;cursor:pointer;color:#26313A;font-size:20px;min-width:44px;min-height:44px}
-.th{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.th{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;min-height:44px}
 details{margin-top:14px}summary{cursor:pointer;color:#6B3350;font-weight:600;font-size:15px;min-height:32px}
 .bar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.steps{display:flex;gap:0;margin:8px 0 14px;border-bottom:1px solid #26313A}.steps span{padding:10px 18px;font-weight:600;font-size:16px;color:#4a5660;border-bottom:4px solid transparent;margin-bottom:-1px}.steps .on{color:#26313A;border-bottom-color:#6B3350}.hide{display:none}.lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#6B3350;text-decoration:underline;cursor:pointer;min-height:32px}textarea{width:100%;margin-top:4px;padding:9px 10px;border:1px solid #26313A;border-radius:0;font:inherit;background:#fff;color:#26313A}textarea:focus{outline:3px solid #6B3350;outline-offset:1px}.nc{text-transform:none}.wh{display:flex;align-items:center;gap:12px;margin-bottom:10px}.wh h4{margin:0}.plus{min-height:36px;min-width:36px;padding:0;font-size:22px;line-height:1}.wrow{margin-bottom:12px}.wrow.extra{position:relative;padding-top:12px;border-top:1px dashed #9aa6a3}.wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-left:4px solid #A47F00;background:#fbf3d6;font-size:15px}.rm{position:absolute;right:0;top:-6px}.req{font-size:20px;line-height:0;vertical-align:-2px;font-weight:700}
+.steps{display:flex;gap:0;margin:8px 0 14px;border-bottom:1px solid #26313A}.steps span{padding:10px 18px;font-weight:600;font-size:16px;color:#4a5660;border-bottom:4px solid transparent;margin-bottom:-1px}.steps .on{color:#26313A;border-bottom-color:#6B3350}.hide{display:none}.steps span{cursor:pointer}.steps span:hover{color:#6B3350}.steps span:focus-visible{outline:2px solid #6B3350;outline-offset:-2px}.steps span[aria-disabled=true]{opacity:.45;cursor:not-allowed}.steps span[aria-disabled=true]:hover{color:#4a5660}.lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#6B3350;text-decoration:underline;cursor:pointer;min-height:32px}textarea{width:100%;margin-top:4px;padding:9px 10px;border:1px solid #26313A;border-radius:0;font:inherit;background:#fff;color:#26313A}textarea:focus{outline:3px solid #6B3350;outline-offset:1px}.nc{text-transform:none}.wh{display:flex;align-items:center;gap:12px;margin-bottom:10px}.wh h4{margin:0}.plus{min-height:36px;min-width:36px;padding:0;font-size:22px;line-height:1}.wrow{margin-bottom:12px}.wrow.extra{position:relative;padding-top:12px;border-top:1px dashed #9aa6a3}
+.xrow{position:relative;padding-top:12px;margin-top:12px;border-top:1px dashed #9aa6a3}.xrow:first-child{margin-top:0}.wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-left:4px solid #A47F00;background:#fbf3d6;font-size:15px}.rm{position:absolute;right:0;top:-6px}.req{font-size:20px;line-height:0;vertical-align:-2px;font-weight:700}
 .err{color:#9b1c1c;margin-top:10px;display:none}
 label,summary,.btn,h1,h2,h3,.steps span,option,#status,.hero p{text-transform:capitalize}input::placeholder{color:#6b767e}
 </style></head><body>
 <svg class="band" viewBox="0 0 1360 240" preserveAspectRatio="none" aria-hidden="true"><rect x="40" y="40" width="74" height="190" fill="#C9BDD9" opacity=".92"/><rect x="128" y="4" width="60" height="226" fill="#6B3350" opacity=".92"/><rect x="204" y="70" width="92" height="160" fill="#E5C4BF" opacity=".92"/><rect x="312" y="25" width="54" height="205" fill="#9FBBC6" opacity=".92"/><rect x="452" y="134" width="46" height="216" fill="#E8D08B" opacity=".92"/><rect x="512" y="80" width="66" height="234" fill="#BECBAF" opacity=".92"/><rect x="592" y="120" width="40" height="260" fill="#26313A" opacity=".92"/><rect x="646" y="98" width="72" height="236" fill="#C9BDD9" opacity=".92"/><rect x="806" y="110" width="88" height="290" fill="#E5C4BF" opacity=".92"/><rect x="910" y="62" width="52" height="294" fill="#9FBBC6" opacity=".92"/><rect x="1056" y="230" width="104" height="214" fill="#E8D08B" opacity=".92"/><rect x="1180" y="230" width="64" height="170" fill="#6B3350" opacity=".92"/><path d="M0 4H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 10H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 16H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 22H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 28H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 34H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 40H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 46H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 52H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 58H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 64H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 70H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 76H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 82H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 88H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 94H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 100H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 106H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 112H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 118H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 124H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 130H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 136H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 142H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 148H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 154H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 160H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 166H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 172H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 178H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 184H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 190H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 196H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 202H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 208H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 214H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 220H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 226H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 230H1360" stroke="#26313A" stroke-width="3"/></svg>
-<div class="hero"><svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true"><path d="M0 16H44" stroke="#6B3350" stroke-width="2"/><path d="M11 30L21 2M23 30L33 2" stroke="#6B3350" stroke-width="5"/></svg><h1>Crashed Music Group · Release Metadata</h1><p>Tell Us About Your Release And Add As Many Tracks As You Need.</p></div>
+<div class="hero"><svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true"><path d="M0 16H44" stroke="#6B3350" stroke-width="2"/><path d="M11 30L21 2M23 30L33 2" stroke="#6B3350" stroke-width="5"/></svg><h1>Crashed Music Group · Client Intake</h1></div>
 <div class="wrap">
-<div class="steps"><span id="s1" class="on">1 · Release</span><span id="s2">2 · Tracks</span></div>
+<div class="steps"><span id="s0" class="hide" role="button" tabindex="0">1 · Client Intake</span><span id="s1" class="on" role="button" tabindex="0">1 · Release</span><span id="s2" role="button" tabindex="0">2 · Tracks</span><span id="s3" class="hide" role="button" tabindex="0">3 · Submit Files</span></div>
+<div id="p0" class="hide"><div class="card"><h2>Client Intake</h2><div class="g" id="client"></div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><h4>Address</h4><div class="g" id="caddr"></div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><div class="wh"><h4>Additional Contacts</h4><button type="button" class="btn ghost plus" id="cplus" aria-label="Add another contact" title="Add another contact">+</button></div><div id="cx"></div></div>
+<div class="bar" style="justify-content:flex-end"><button class="btn ghost" id="skip0" type="button">Skip</button><button class="btn" id="next0" type="button" disabled>Next: release details →</button></div></div>
 <div id="p1"><div class="card"><h2>Release details</h2><div class="g" id="album"></div>
 <hr style="border:0;border-top:1px solid #26313A;margin:18px 0"><div class="g" id="albumMore"></div></div>
-<div class="bar" style="justify-content:flex-end"><button class="btn" id="next" type="button" disabled>Next: add tracks →</button></div></div>
+<div class="bar"><button class="btn ghost hide" id="back1" type="button">← Back</button><button class="btn" id="next" type="button" disabled style="margin-left:auto">Next: add tracks →</button></div></div>
 <div id="p2" class="hide">
-<div class="card" style="background:none;border:0;padding:0"><div class="bar" style="margin-bottom:12px"><h2 style="margin:0">Tracks</h2><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="pasteLink" class="btn ghost" aria-expanded="false" aria-controls="pastebox">Paste Track Names</button><button class="btn ghost" type="button" id="add">+ Add track</button></div></div>
+<div class="card" style="background:none;border:0;padding:0"><div class="bar" style="margin-bottom:12px"><h2 style="margin:0">Tracks</h2><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="pasteLink" class="btn ghost" aria-expanded="false" aria-controls="pastebox">Paste Track Names</button></div></div>
 <div id="pastebox" class="card hide"><label for="pasteTa">Paste Your Track Names, One Per Line</label><textarea id="pasteTa" rows="6" placeholder="Track One&#10;Track Two&#10;Track Three"></textarea><div class="bar" style="margin-top:10px;justify-content:flex-end"><button type="button" class="btn ghost" id="pasteCancel">Cancel</button><button type="button" class="btn" id="pasteGo">Add These Tracks</button></div></div><div id="tracks"></div></div>
 <div class="card bar"><button class="btn ghost" id="back" type="button">← Back</button><span id="status"></span><button class="btn" id="dl" type="button">Submit release</button></div>
 <div class="err" id="err"></div></div>
+<div id="p3" class="hide"><div class="card"><h2>Submit Files</h2>
+<div class="g" style="grid-template-columns:1fr"><label>Google Drive Folder Link<input type="text" data-fl="Drive folder link" id="flink" autocomplete="off" placeholder="Paste The Link To Your Google Drive Folder"></label>
+<p class="wwarn hide" id="flwarn" role="status">This doesn't look like a Google Drive link. Please double-check it. You can still continue.</p>
+<p style="margin:0;font-size:14px;color:#4a5660">Put Your Audio And Artwork In One Google Drive Folder. Set Folder General Access Sharing From "Restricted" To "Anyone With The Link".</p>
+<label>Notes<textarea data-fl="Notes" id="fnotes" rows="4" placeholder="Anything Else We Should Know?"></textarea></label></div></div>
+<div class="card bar"><button class="btn ghost" id="back3" type="button">← Back</button></div></div>
 </div>
 <script>
 // Add more languages here:
@@ -66,19 +75,19 @@ function field(f,pre){const[n,l,t,r,h,h2]=f;let i;
  else i=`<input type="${t}" data-f="${n}" ${h2?`value="${h2}"`:""}  ${r?"required":""} ${h&&t==="text"?`placeholder="${tc(h)}"`:""}>`;
  return `<label>${l}${r?` <b class="req" style="color:${RC[RN2++%RC.length]}">*</b>`:""}${i}</label>`}
 $("#album").innerHTML=A.map(f=>field(f)).join("");$("#albumMore").innerHTML=AM.map(f=>field(f)).join("");
-function addTrack(){const d=document.createElement("div");d.className="card track";
- d.innerHTML=`<div class="th"><h3></h3><button class="x" type="button" title="Remove">✕</button></div><div class="g">${T.slice(0,8).concat(TM_UP).map(f=>field(f)).join("")}</div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><div class="wh"><h4>Writer Details</h4><button type="button" class="btn ghost plus" aria-label="Add another writer line" title="Add another writer line">+</button></div><div class="wd"><div class="g wrow">${T.slice(8).map(f=>field(f)).join("")}<p class="wwarn hide" role="status"></p></div></div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><h4>Studio Details</h4><div class="g">${TM.map(f=>field(f)).join("")}</div>`;
+function addTrack(after){const d=document.createElement("div");d.className="card track";
+ d.innerHTML=`<div class="th"><h3></h3><button class="x" type="button" title="Remove">✕</button></div><div class="g">${T.slice(0,8).concat(TM_UP).map(f=>field(f)).join("")}</div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><div class="wh"><h4>Writer Details</h4><button type="button" class="btn ghost plus" aria-label="Add another writer line" title="Add another writer line">+</button></div><div class="wd"><div class="g wrow">${T.slice(8).map(f=>field(f)).join("")}<p class="wwarn hide" role="status"></p></div></div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><h4>Studio Details</h4><div class="g">${TM.map(f=>field(f)).join("")}</div><div class="bar" style="justify-content:flex-end;margin-top:16px"><button type="button" class="btn ghost addhere">+ Add Track</button></div>`;
+ d.querySelector(".addhere").onclick=()=>{const n=addTrack(d);n.scrollIntoView({behavior:"smooth",block:"start"});const i=n.querySelector("input");if(i)i.focus({preventScroll:true})};
  d.querySelector(".plus").onclick=()=>{const w=document.createElement("div");w.className="g wrow extra";w.innerHTML=T.slice(8).map(f=>field(f)).join("")+'<p class="wwarn hide" role="status"></p><div class="rm"><button type="button" class="x" aria-label="Remove this writer line" title="Remove this line">✕</button></div>';w.querySelector(".rm .x").onclick=()=>w.remove();d.querySelector(".wd").appendChild(w);w.querySelector("input").focus()};
- d.querySelector(".x").onclick=()=>{if(document.querySelectorAll(".track").length>1){d.remove();num()}};
- $("#tracks").appendChild(d);num();}
-function num(){document.querySelectorAll(".track").forEach((t,i)=>t.querySelector("h3").textContent="Track "+(i+1))}
+ d.querySelector(".x").onclick=()=>{const l=[...document.querySelectorAll(".track")];if(l.length>1&&l[0]!==d){d.remove();num()}};
+ if(after&&after.parentNode)after.after(d);else $("#tracks").appendChild(d);num();return d;}
+function num(){document.querySelectorAll(".track").forEach((t,i)=>{t.querySelector("h3").textContent="Track "+(i+1);t.querySelector(".th .x").style.display=i?"":"none"})}
 document.addEventListener("change",ev=>{const d=ev.target.closest&&ev.target.closest("details.ms");if(!d)return;if(d.dataset.ms==="single"){d.querySelector(".msb").textContent=ev.target.value;d.open=false;return}const bx=[...d.querySelectorAll("input")],w=bx.find(x=>x.hasAttribute("data-def"));
  if(w){if(ev.target===w){if(w.checked)bx.forEach(x=>{if(x!==w)x.checked=false})}else if(ev.target.checked)w.checked=false;if(!bx.some(x=>x.checked))w.checked=true}
  const v=bx.filter(x=>x.checked&&x.value).map(x=>x.value);d.querySelector(".msb").textContent=v.length?(v.length>6?v.length+" Selected":v.join(", ")):(d.dataset.ms==="xterr"?"":"None")});
 document.addEventListener("click",ev=>{const d=ev.target.closest&&ev.target.closest("details.ms");document.querySelectorAll("details.ms[open]").forEach(o=>{if(o!==d)o.open=false})});
 document.addEventListener("input",ev=>{const r=ev.target.closest&&ev.target.closest(".wrow");if(!r)return;const g=f=>r.querySelector('[data-f="'+f+'"]').value.trim(),w=g("Writer"),p=g("Publisher"),n=r.querySelector(".wwarn");
  const m=w&&!p?"This Writer has no Publisher. FUGA pairs each Writer with a Publisher, so add one if you can.":!w&&p?"This Publisher has no Writer. FUGA pairs each Publisher with a Writer.":"";n.textContent=m;n.classList.toggle("hide",!m)});
-$("#add").onclick=addTrack;
 $("#pasteLink").onclick=()=>{const b=$("#pastebox"),o=b.classList.toggle("hide")===false;$("#pasteLink").setAttribute("aria-expanded",o);if(o)$("#pasteTa").focus()};
 $("#pasteCancel").onclick=()=>{$("#pastebox").classList.add("hide");$("#pasteLink").setAttribute("aria-expanded",false)};
 $("#pasteGo").onclick=()=>{
@@ -91,19 +100,65 @@ $("#pasteGo").onclick=()=>{
  $("#pasteTa").value="";$("#pastebox").classList.add("hide");$("#pasteLink").setAttribute("aria-expanded",false);
  const last=[...document.querySelectorAll(".track")].pop();last.scrollIntoView({block:"nearest"})};
 addTrack();
-function step(n){$("#p1").classList.toggle("hide",n!=1);$("#p2").classList.toggle("hide",n!=2);$("#s1").classList.toggle("on",n==1);$("#s2").classList.toggle("on",n==2);scrollTo(0,0)}
+var stepReady=false;
+function step(n){$("#p0").classList.toggle("hide",n!=0);$("#s0").classList.toggle("on",n==0);$("#p1").classList.toggle("hide",n!=1);$("#p2").classList.toggle("hide",n!=2);$("#s1").classList.toggle("on",n==1);$("#s2").classList.toggle("on",n==2);$("#p3").classList.toggle("hide",n!=3);$("#s3").classList.toggle("on",n==3);scrollTo(0,0);syncTabs();if(stepReady){try{parent.postMessage({artistFormStep:n},"*")}catch(e){}}}
 // PREVIEW ONLY: leave false in the live file. When true, Next is always clickable.
 const PREVIEW_SKIP_REQUIRED=false;
+// PREVIEW ONLY for now: the Submit Files step. Leave false in the live file until it is confirmed.
+const FILES=true;
+if(FILES){
+ $("#s3").classList.remove("hide");
+ const nb=document.createElement("button");nb.type="button";nb.className="btn";nb.id="next2";nb.textContent="Next: Submit Files →";
+ const bar=$("#dl").parentNode;bar.replaceChild(nb,$("#dl"));
+ const bar3=$("#back3").parentNode;bar3.appendChild(Object.assign(document.createElement("span"),{id:"status"}));
+ const sb=document.createElement("button");sb.type="button";sb.className="btn";sb.id="dl";sb.textContent="Submit release";bar3.appendChild(sb);
+ bar.querySelector("#status")&&bar.querySelector("#status").remove();
+ nb.onclick=()=>step(3);$("#back3").onclick=()=>step(2);
+ $("#flink").addEventListener("input",()=>{const v=$("#flink").value.trim();$("#flwarn").classList.toggle("hide",!v||/^(https?:\/\/)?(drive|docs)\.google\.com\//i.test(v))});
+}
+// PREVIEW ONLY for now: the Client Intake step. Leave false in the live file until the field list is confirmed.
+const INTAKE=true;
+const CL=[["Contact name","Full legal name","text",1],["Email","Email","email",1],["Phone","Phone","tel"],["Artist company","Artist / Company name","text"],["Name on account","Name on bank account","text"],["IBAN","IBAN","text"]];
+const CA=[["Address line 1","Address line 1","text"],["Address line 2","Address line 2","text"],["Town / City","Town / City","text"],["County / State","County / State","text"],["Postcode","Postcode","text"],["Country","Country","text"]];
+const XC=[["xname","Name","text"],["xemail","Email","email"],["xphone","Phone","tel"]];
+const addX=v=>{const w=document.createElement("div");w.className="g xrow";w.innerHTML=XC.map(f=>field(f)).join("")+'<div class="rm"><button type="button" class="x" aria-label="Remove this contact" title="Remove this contact">✕</button></div>';
+ if(v)w.querySelectorAll("[data-f]").forEach(e=>{e.value=v[e.dataset.f]||""});
+ w.querySelector(".rm .x").onclick=()=>{w.remove();document.dispatchEvent(new Event("xchange"))};$("#cx").appendChild(w);return w};
+const normIban=v=>v.replace(/\s+/g,"").toUpperCase();
+const ibanOK=v=>{v=normIban(v);if(!/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/.test(v))return false;const r=(v.slice(4)+v.slice(0,4)).replace(/[A-Z]/g,c=>c.charCodeAt(0)-55);let m=0;for(const d of r)m=(m*10+ +d)%97;return m===1};
+const BANK=["Name on account","IBAN"];
+const getClient=()=>{const c={};document.querySelectorAll("#client [data-f],#caddr [data-f]").forEach(e=>c[e.dataset.f]=getv(e));if(c.IBAN)c.IBAN=normIban(c.IBAN);
+ c.additional=[...document.querySelectorAll("#cx .xrow")].map(w=>{const o={};w.querySelectorAll("[data-f]").forEach(e=>o[e.dataset.f]=getv(e));return o}).filter(o=>o.xname||o.xemail||o.xphone);return c};
+if(INTAKE){
+ $("#client").innerHTML=CL.map(f=>field(f)).join("");
+ BANK.forEach(n=>{const e=$('#client [data-f="'+n+'"]');e.setAttribute("autocomplete","off");e.setAttribute("autocapitalize",n==="IBAN"?"characters":"off");e.setAttribute("spellcheck","false")});
+ {const ib=$('#client [data-f="IBAN"]'),nt=document.createElement("p");nt.className="wwarn hide";nt.setAttribute("role","status");nt.textContent="This IBAN doesn't look right. Please double-check it. You can still continue.";ib.parentNode.appendChild(nt);
+  ib.addEventListener("input",()=>{const bad=ib.value.trim()&&!ibanOK(ib.value);nt.classList.toggle("hide",!bad)})}
+ $("#caddr").innerHTML=CA.map(f=>field(f)).join("");
+ $("#s0").classList.remove("hide");$("#s0").textContent="1 · Client Intake";$("#s1").textContent="2 · Release";$("#s2").textContent="3 · Tracks";$("#s3").textContent="4 · Submit Files";
+ const ok0=()=>$("#next0").disabled=!PREVIEW_SKIP_REQUIRED&&!([...document.querySelectorAll("#p0 input[required]")].every(i=>i.value.trim())&&[...document.querySelectorAll("#p0 input")].every(i=>i.checkValidity()));
+ document.addEventListener("input",ev=>{if(ev.target.closest&&ev.target.closest("#p0"))ok0()});document.addEventListener("xchange",ok0);ok0();
+ $("#cplus").onclick=()=>{const w=addX();w.querySelector("input").focus();ok0()};
+ $("#back1").classList.remove("hide");$("#back1").onclick=()=>step(0);
+ $("#next0").onclick=()=>{if(!$("#next0").disabled)step(1)};$("#skip0").onclick=()=>step(1);
+ const again=location.hash==="#again";if(again)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
+ let saved=null;try{saved=JSON.parse(sessionStorage.getItem("artistFormClient")||"null");sessionStorage.removeItem("artistFormClient")}catch(e){}
+ if(saved||again){saved=saved||{};document.querySelectorAll("#client [data-f],#caddr [data-f]").forEach(e=>{if(saved[e.dataset.f])e.value=saved[e.dataset.f]});(saved.additional||[]).forEach(v=>addX(v));ok0();step(1)}else step(0);
+}
+function syncTabs(){const n=$("#next");if(n)["#s2","#s3"].forEach(i=>{const t=$(i);if(t)t.setAttribute("aria-disabled",n.disabled?"true":"false")})}
+document.addEventListener("input",()=>setTimeout(syncTabs,0));document.addEventListener("change",()=>setTimeout(syncTabs,0));
+const goTab=n=>{if(n>=2&&$("#next").disabled)return;step(n)};
+[["#s0",0],["#s1",1],["#s2",2],["#s3",3]].forEach(([id,n])=>{const e=$(id);e.onclick=()=>goTab(n);e.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();goTab(n)}}});
 const reqOK=()=>$("#next").disabled=!PREVIEW_SKIP_REQUIRED&&![...document.querySelectorAll("#album input[required]")].every(i=>i.value.trim());
-document.querySelectorAll("#album input").forEach(i=>i.addEventListener("input",reqOK));reqOK();
+document.querySelectorAll("#album input").forEach(i=>i.addEventListener("input",reqOK));reqOK();syncTabs();
 $("#next").onclick=()=>{const b=PREVIEW_SKIP_REQUIRED?null:[...document.querySelectorAll("#album input[required]")].find(i=>!i.value.trim());if(b){b.focus();b.reportValidity&&0;b.style.borderColor="#dc2626";return}step(2)};
 $("#back").onclick=()=>step(1);
 const ENDPOINT="https://script.google.com/macros/s/AKfycbzqyb68b1x59gIWGXtVu3vAtdCfdtiSDmCbbDvJVJLJ-VXM-dMn7tIOa0I--g_i9CwK/exec";
 const esc=v=>/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
 $("#dl").onclick=()=>{
  const err=$("#err");err.style.display="none";
- const bad=[...document.querySelectorAll("input[required]")].find(i=>!i.value.trim());
- if(bad){bad.scrollIntoView({block:"center"});bad.focus();err.textContent="Please Fill In The Fields Marked *.";err.style.display="block";return}
+ const bad=[...document.querySelectorAll("input[required]")].find(i=>!i.closest("#p0")&&!i.value.trim());
+ if(bad&&!PREVIEW_SKIP_REQUIRED){const pg=bad.closest("[id^=p]");if(pg&&/^p\d$/.test(pg.id))step(+pg.id.slice(1));bad.scrollIntoView({block:"center"});bad.focus();err.textContent="Please Fill In The Fields Marked *.";err.style.display="block";return}
  const al={};document.querySelectorAll("#album [data-f],#albumMore [data-f]").forEach(e=>al[e.dataset.f]=getv(e));
  const rows=[...document.querySelectorAll(".track")].map((t,i)=>{
   const r={...al,"Track sequence":i+1,"Volume number":1};
@@ -116,12 +171,15 @@ $("#dl").onclick=()=>{
   if(!r["Track primary artists"])r["Track primary artists"]=al["Primary artists"];
   if(!r["Track main genre"])r["Track main genre"]=al["Main genre"];
   return HEAD.map(h=>String(r[h]??""))});
+ let cl=INTAKE?getClient():null;if(cl&&!Object.keys(cl).some(k=>k==="additional"?cl[k].length:cl[k]))cl=null;
+ const fl=FILES?{"Drive folder link":($("#flink").value||"").trim(),"Notes":($("#fnotes").value||"").trim()}:null;const hasFiles=fl&&(fl["Drive folder link"]||fl.Notes);
  const st=$("#status"),b=$("#dl");b.disabled=true;st.textContent="Sending…";
- fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({rows:rows})})
- .then(()=>{document.querySelector(".wrap").innerHTML='<div class="card" style="text-align:center;padding:60px 20px"><h2>Thank You!</h2><p>Your Release Metadata Has Been Submitted.</p></div>'})
+ (PREVIEW_SKIP_REQUIRED?Promise.resolve():fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(Object.assign({},cl?{client:cl}:{},hasFiles?{files:fl}:{},{rows:rows}))}))
+ .then(()=>{document.querySelector(".wrap").innerHTML='<div class="card" style="text-align:center;padding:60px 20px"><h2>Thank You!</h2><p>Your Release Metadata Has Been Submitted.</p><button type="button" class="btn" id="again" style="margin-top:18px">Submit Another Release</button></div>';document.getElementById("again").onclick=()=>{if(INTAKE){try{sessionStorage.setItem("artistFormClient",JSON.stringify(Object.fromEntries(Object.entries(cl||{}).filter(([k])=>!BANK.includes(k)))))}catch(e){}location.hash="again"}location.reload()}})
  .catch(()=>{b.disabled=false;st.textContent="Sorry, Something Went Wrong. Please Try Again."});};
+stepReady=true;
 </script><script>
-(function(){function h(){try{parent.postMessage({artistFormHeight:document.documentElement.scrollHeight},"*")}catch(e){}}
+(function(){function h(){try{parent.postMessage({artistFormHeight:Math.ceil(document.body.offsetHeight)+24},"*")}catch(e){}}
 addEventListener("load",h);addEventListener("resize",h);
 new MutationObserver(h).observe(document.body,{childList:true,subtree:true,attributes:true});setInterval(h,700)})();
 </script>
