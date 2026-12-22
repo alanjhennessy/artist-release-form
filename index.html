@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artist Release Metadata Form</title>
+<meta name="claude:search" content="A two-step release metadata form for music artists. Enter release details, then add as many tracks as needed and submit. Fuchsia, navy-green and violet label-style design; also called a music ingestion or delivery form.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Familjen Grotesk',system-ui,sans-serif;background:#E9EDEC;color:#26313A;font-size:17px;line-height:1.45}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #6B3350;outline-offset:3px}
+.band{display:block;width:100%;height:clamp(64px,9vw,110px)}
+.hero{max-width:1000px;margin:0 auto;padding:22px 16px 6px;display:flex;align-items:center;gap:14px}
+.hero svg{flex:none}.hero h1{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em}.hero p{margin:0 0 0 auto;font-size:15px;color:#4a5660}
+.wrap{max-width:1000px;margin:0 auto 60px;padding:0 16px}
+.card{background:#fff;border:1px solid #26313A;border-radius:0;padding:16px 18px;margin-bottom:12px}
+h4{margin:0 0 10px;font-size:17px;font-weight:600;color:#6B3350;text-transform:capitalize}
+h2,h3{margin:0;font-weight:600;letter-spacing:-.01em;color:#6B3350}h2{margin:0 0 14px;font-size:24px}h3{font-size:20px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}@media(max-width:900px){.g{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.g{grid-template-columns:1fr}.hero p{display:none}}
+label{font-size:14px;font-weight:600;display:block}label small{font-weight:400;color:#555}
+.ms{position:relative;margin-top:4px;border:1px solid #26313A;background:#fff}.ms .msb{list-style:none;padding:9px 10px;min-height:44px;display:flex;align-items:center;color:#26313A;font-weight:400;font-size:17px;cursor:pointer;text-transform:none;margin:0}.ms .msb::-webkit-details-marker{display:none}.ms .msb:empty::before{content:"\00a0"}.ms .msb::after{content:"▾";margin-left:auto}
+.mslist{max-height:240px;overflow:auto;border-top:1px solid #26313A;background:#fff}.mo{display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:44px;font-weight:400;font-size:16px;margin:0}.mo:hover{background:#E9EDEC}.mo input{width:20px;height:20px;min-height:0;margin:0;accent-color:#6B3350}
+input,select,textarea{width:100%;margin-top:4px;padding:9px 10px;border:1px solid #26313A;border-radius:0;font:inherit;background:#fff;color:#26313A;min-height:44px}
+input:focus,select:focus{outline:3px solid #6B3350;outline-offset:1px;border-color:#6B3350}
+.btn{border:1px solid #6B3350;border-radius:0;padding:0 22px;min-height:44px;font:inherit;font-weight:600;color:#fff;cursor:pointer;background:#6B3350}
+.btn:disabled{background:#c9d1cf;border-color:#c9d1cf;color:#5b6b66;cursor:not-allowed;opacity:1}.btn:hover:not(:disabled){background:#26313A;border-color:#26313A}
+.ghost{background:transparent;color:#26313A;border:1px solid #26313A}.ghost:hover{background:#26313A;color:#fff}
+.x{background:none;border:0;cursor:pointer;color:#26313A;font-size:20px;min-width:44px;min-height:44px}
+.th{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+details{margin-top:14px}summary{cursor:pointer;color:#6B3350;font-weight:600;font-size:15px;min-height:32px}
+.bar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.steps{display:flex;gap:0;margin:8px 0 14px;border-bottom:1px solid #26313A}.steps span{padding:10px 18px;font-weight:600;font-size:16px;color:#4a5660;border-bottom:4px solid transparent;margin-bottom:-1px}.steps .on{color:#26313A;border-bottom-color:#6B3350}.hide{display:none}.lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#6B3350;text-decoration:underline;cursor:pointer;min-height:32px}textarea{width:100%;margin-top:4px;padding:9px 10px;border:1px solid #26313A;border-radius:0;font:inherit;background:#fff;color:#26313A}textarea:focus{outline:3px solid #6B3350;outline-offset:1px}.nc{text-transform:none}.wh{display:flex;align-items:center;gap:12px;margin-bottom:10px}.wh h4{margin:0}.plus{min-height:36px;min-width:36px;padding:0;font-size:22px;line-height:1}.wrow{margin-bottom:12px}.wrow.extra{position:relative;padding-top:12px;border-top:1px dashed #9aa6a3}.wwarn{grid-column:1/-1;margin:0;padding:6px 10px;border-left:4px solid #A47F00;background:#fbf3d6;font-size:15px}.rm{position:absolute;right:0;top:-6px}.req{font-size:20px;line-height:0;vertical-align:-2px;font-weight:700}
+.err{color:#9b1c1c;margin-top:10px;display:none}
+label,summary,.btn,h1,h2,h3,.steps span,option,#status,.hero p{text-transform:capitalize}input::placeholder{color:#6b767e}
+</style></head><body>
+<svg class="band" viewBox="0 0 1360 240" preserveAspectRatio="none" aria-hidden="true"><rect x="40" y="40" width="74" height="190" fill="#C9BDD9" opacity=".92"/><rect x="128" y="4" width="60" height="226" fill="#6B3350" opacity=".92"/><rect x="204" y="70" width="92" height="160" fill="#E5C4BF" opacity=".92"/><rect x="312" y="25" width="54" height="205" fill="#9FBBC6" opacity=".92"/><rect x="452" y="134" width="46" height="216" fill="#E8D08B" opacity=".92"/><rect x="512" y="80" width="66" height="234" fill="#BECBAF" opacity=".92"/><rect x="592" y="120" width="40" height="260" fill="#26313A" opacity=".92"/><rect x="646" y="98" width="72" height="236" fill="#C9BDD9" opacity=".92"/><rect x="806" y="110" width="88" height="290" fill="#E5C4BF" opacity=".92"/><rect x="910" y="62" width="52" height="294" fill="#9FBBC6" opacity=".92"/><rect x="1056" y="230" width="104" height="214" fill="#E8D08B" opacity=".92"/><rect x="1180" y="230" width="64" height="170" fill="#6B3350" opacity=".92"/><path d="M0 4H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 10H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 16H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 22H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 28H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 34H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 40H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 46H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 52H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 58H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 64H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 70H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 76H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 82H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 88H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 94H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 100H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 106H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 112H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 118H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 124H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 130H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 136H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 142H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 148H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 154H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 160H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 166H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 172H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 178H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 184H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 190H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 196H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 202H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 208H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 214H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 220H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 226H1360" stroke="#E9EDEC" stroke-width="1" opacity=".38"/><path d="M0 230H1360" stroke="#26313A" stroke-width="3"/></svg>
+<div class="hero"><svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true"><path d="M0 16H44" stroke="#6B3350" stroke-width="2"/><path d="M11 30L21 2M23 30L33 2" stroke="#6B3350" stroke-width="5"/></svg><h1>Crashed Music Group · Release Metadata</h1><p>Tell Us About Your Release And Add As Many Tracks As You Need.</p></div>
+<div class="wrap">
+<div class="steps"><span id="s1" class="on">1 · Release</span><span id="s2">2 · Tracks</span></div>
+<div id="p1"><div class="card"><h2>Release details</h2><div class="g" id="album"></div>
+<hr style="border:0;border-top:1px solid #26313A;margin:18px 0"><div class="g" id="albumMore"></div></div>
+<div class="bar" style="justify-content:flex-end"><button class="btn" id="next" type="button" disabled>Next: add tracks →</button></div></div>
+<div id="p2" class="hide">
+<div class="card" style="background:none;border:0;padding:0"><div class="bar" style="margin-bottom:12px"><h2 style="margin:0">Tracks</h2><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="pasteLink" class="btn ghost" aria-expanded="false" aria-controls="pastebox">Paste Track Names</button><button class="btn ghost" type="button" id="add">+ Add track</button></div></div>
+<div id="pastebox" class="card hide"><label for="pasteTa">Paste Your Track Names, One Per Line</label><textarea id="pasteTa" rows="6" placeholder="Track One&#10;Track Two&#10;Track Three"></textarea><div class="bar" style="margin-top:10px;justify-content:flex-end"><button type="button" class="btn ghost" id="pasteCancel">Cancel</button><button type="button" class="btn" id="pasteGo">Add These Tracks</button></div></div><div id="tracks"></div></div>
+<div class="card bar"><button class="btn ghost" id="back" type="button">← Back</button><span id="status"></span><button class="btn" id="dl" type="button">Submit release</button></div>
+<div class="err" id="err"></div></div>
+</div>
+<script>
+// Add more languages here:
+const LANGS=["English","Irish","Spanish","French","German","Italian","Latin"];
+const HEAD=["Album title","Album version","Album display artist","UPC","Catalog number","Primary artists","Featuring artists","Release date","Original release date","Main genre","Main subgenre","Alternate genre","Alternate subgenre","Label","CLine year","CLine name","PLine year","PLine name","Parental advisory","Recording year","Recording location","Album format","Number of volumes","Territories","Excluded territories","Language (Metadata)","Catalog tier","Track title","Version title","ISRC","Track primary artists","Track featuring artists","Track display artist","Volume number","Track main genre","Track main subgenre","Track alternate genre","Track alternate subgenre","Track language (Metadata)","Audio language","Lyrics","Available separately","Track parental advisory","Preview start","Preview length","Track recording year","Track recording location","Composer","Lyricist","Mastering Engineer","Producer","Programmer","Remixer","Vocals","Writer","Publisher","Track sequence","Track catalog tier","Original file name","Movement title","Classical key","Classical work","Always send display title","Movement number","Classical catalog"];
+// [field, label, type, required, hint/options]
+const A=[["Album title","Release title","text",1],["Album display artist","Artist name","text",1],["Primary artists","Primary artist<span class=nc>(s)</span>","text",1,"Separate with pipe symbol (|)"],["Featuring artists","Featuring artists","text"],["Release date","Release date","date",1],["Original release date","Original release date","date"],["Label","Label","text",0],["Album version","Version","text",0,"e.g. Deluxe Edition"],["Main genre","Main genre","text",1],["Main subgenre","Subgenre","text"],["Alternate genre","Alternate genre","text"],["Alternate subgenre","Alternate subgenre","text"],["UPC","UPC","text",0,"Leave blank if unknown"],["Catalog number","Catalog number","text",0]];
+const AM=[["CLine year","© year","text"],["CLine name","© owner","text"],["PLine year","℗ year","text"],["PLine name","℗ owner","text"],["Parental advisory","Parental advisory","select",0,["None","Explicit","Clean"]],["Recording year","Recording year","text"],["Recording location","Recording location","text"],["Album format","Format","select",0,["Album","Single","EP"]],["Language (Metadata)","Metadata language","select",0,LANGS],["Territories","Territories","terr"],["Excluded territories","Excluded territories","xterr"]];
+const T=[["Track title","Track title","text",1],["Version title","Version","text",0,"e.g. Radio Edit"],["ISRC","ISRC","text",0,"Leave blank if unknown"],["Original file name","Audio file name","text",0,"e.g. CAT NO_1_01.wav"],["Track primary artists","Primary artist<span class=nc>(s)</span>","text",0,"Defaults to release artist"],["Track featuring artists","Featuring","text"],["Track parental advisory","Explicit?","select",0,["None","Explicit","Clean"]],["Audio language","Audio language","select",0,LANGS],["Composer","Composer","text"],["Lyricist","Lyricist","text"],["Writer","Writer","text"],["Publisher","Publisher","text"]];
+const TM_UP=[["Track main genre","Genre (if different)","text"],["Preview start","Preview start (sec)","text"],["Preview length","Preview length (sec)","text"],["Track recording year","Recording year","text"],["Track recording location","Recording location","text"],["Lyrics","Lyrics","text"]];const TM=[["Vocals","Vocals","text"],["Producer","Producer","text"],["Remixer","Remixer","text"],["Programmer","Programmer","text"],["Mastering Engineer","Mastering engineer","text"]];
+const getv=e=>e.dataset.ms?[...e.querySelectorAll("input:checked")].map(o=>o.value).filter(Boolean).join("|"):e.value.trim();
+const $=s=>document.querySelector(s);
+const CODES="AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS XK YE YT ZA ZM ZW".split(" ");const RN=new Intl.DisplayNames(["en"],{type:"region"});
+const CO=CODES.map(c=>[c,RN.of(c)||c]).sort((a,b)=>a[1].localeCompare(b[1]));
+const tc=x=>x.split(" ").map(w=>/^e\.g\.$/i.test(w)?"e.g.":w.charAt(0).toUpperCase()+w.slice(1)).join(" ");
+// Deep shades of the header band colours, so asterisks stay readable
+const RC=["#6B3350","#3F7F9A","#A47F00","#5E8A3C","#B0544A","#7A55B5"];let RN2=0;
+function field(f,pre){const[n,l,t,r,h,h2]=f;let i;
+ if(t==="terr"||t==="xterr")i=`<details class="ms" data-ms="${t}" data-f="${n}"><summary class="msb">${t==="terr"?"World":""}</summary><div class="mslist">${t==="terr"?'<label class="mo"><input type="checkbox" value="World" data-def checked> World (Worldwide)</label>':'<label class="mo"><input type="checkbox" value="" data-def checked> None (Leave Empty)</label>'}${CO.map(([c,x])=>`<label class="mo"><input type="checkbox" value="${c}"> ${x} (${c})</label>`).join("")}</div></details>`;
+ else
+ if(t==="select"){const nm="r"+Math.random().toString(36).slice(2);i=`<details class="ms" data-ms="single" data-f="${n}"><summary class="msb">${h[0]}</summary><div class="mslist">${h.map((o,k)=>`<label class="mo"><input type="radio" name="${nm}" value="${o}" ${k?"":"checked"}> ${o}</label>`).join("")}</div></details>`}
+ else i=`<input type="${t}" data-f="${n}" ${h2?`value="${h2}"`:""}  ${r?"required":""} ${h&&t==="text"?`placeholder="${tc(h)}"`:""}>`;
+ return `<label>${l}${r?` <b class="req" style="color:${RC[RN2++%RC.length]}">*</b>`:""}${i}</label>`}
+$("#album").innerHTML=A.map(f=>field(f)).join("");$("#albumMore").innerHTML=AM.map(f=>field(f)).join("");
+function addTrack(){const d=document.createElement("div");d.className="card track";
+ d.innerHTML=`<div class="th"><h3></h3><button class="x" type="button" title="Remove">✕</button></div><div class="g">${T.slice(0,8).concat(TM_UP).map(f=>field(f)).join("")}</div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><div class="wh"><h4>Writer Details</h4><button type="button" class="btn ghost plus" aria-label="Add another writer line" title="Add another writer line">+</button></div><div class="wd"><div class="g wrow">${T.slice(8).map(f=>field(f)).join("")}<p class="wwarn hide" role="status"></p></div></div><hr style="border:0;border-top:1px solid #26313A;margin:18px 0 12px"><h4>Studio Details</h4><div class="g">${TM.map(f=>field(f)).join("")}</div>`;
+ d.querySelector(".plus").onclick=()=>{const w=document.createElement("div");w.className="g wrow extra";w.innerHTML=T.slice(8).map(f=>field(f)).join("")+'<p class="wwarn hide" role="status"></p><div class="rm"><button type="button" class="x" aria-label="Remove this writer line" title="Remove this line">✕</button></div>';w.querySelector(".rm .x").onclick=()=>w.remove();d.querySelector(".wd").appendChild(w);w.querySelector("input").focus()};
+ d.querySelector(".x").onclick=()=>{if(document.querySelectorAll(".track").length>1){d.remove();num()}};
+ $("#tracks").appendChild(d);num();}
+function num(){document.querySelectorAll(".track").forEach((t,i)=>t.querySelector("h3").textContent="Track "+(i+1))}
+document.addEventListener("change",ev=>{const d=ev.target.closest&&ev.target.closest("details.ms");if(!d)return;if(d.dataset.ms==="single"){d.querySelector(".msb").textContent=ev.target.value;d.open=false;return}const bx=[...d.querySelectorAll("input")],w=bx.find(x=>x.hasAttribute("data-def"));
+ if(w){if(ev.target===w){if(w.checked)bx.forEach(x=>{if(x!==w)x.checked=false})}else if(ev.target.checked)w.checked=false;if(!bx.some(x=>x.checked))w.checked=true}
+ const v=bx.filter(x=>x.checked&&x.value).map(x=>x.value);d.querySelector(".msb").textContent=v.length?(v.length>6?v.length+" Selected":v.join(", ")):(d.dataset.ms==="xterr"?"":"None")});
+document.addEventListener("click",ev=>{const d=ev.target.closest&&ev.target.closest("details.ms");document.querySelectorAll("details.ms[open]").forEach(o=>{if(o!==d)o.open=false})});
+document.addEventListener("input",ev=>{const r=ev.target.closest&&ev.target.closest(".wrow");if(!r)return;const g=f=>r.querySelector('[data-f="'+f+'"]').value.trim(),w=g("Writer"),p=g("Publisher"),n=r.querySelector(".wwarn");
+ const m=w&&!p?"This Writer has no Publisher. FUGA pairs each Writer with a Publisher, so add one if you can.":!w&&p?"This Publisher has no Writer. FUGA pairs each Publisher with a Writer.":"";n.textContent=m;n.classList.toggle("hide",!m)});
+$("#add").onclick=addTrack;
+$("#pasteLink").onclick=()=>{const b=$("#pastebox"),o=b.classList.toggle("hide")===false;$("#pasteLink").setAttribute("aria-expanded",o);if(o)$("#pasteTa").focus()};
+$("#pasteCancel").onclick=()=>{$("#pastebox").classList.add("hide");$("#pasteLink").setAttribute("aria-expanded",false)};
+$("#pasteGo").onclick=()=>{
+ let lines=$("#pasteTa").value.split(/\r?\n/).map(l=>l.trim()).filter(Boolean);
+ if(!lines.length)return;
+ const num=/^(\d+)\s*[.)\-:]\s*|^(\d+)\s+/;
+ if(lines.every((l,i)=>{const m=l.match(num);return m&&+(m[1]||m[2])===i+1&&l.replace(num,"").trim()}))lines=lines.map(l=>l.replace(num,"").trim());
+ const blank=()=>[...document.querySelectorAll(".track")].find(t=>![...t.querySelectorAll("[data-f]")].some(e=>e.dataset.ms?false:e.tagName==="INPUT"&&e.value.trim()));
+ lines.forEach(title=>{let t=blank();if(!t){addTrack();t=[...document.querySelectorAll(".track")].pop()}t.querySelector('[data-f="Track title"]').value=title});
+ $("#pasteTa").value="";$("#pastebox").classList.add("hide");$("#pasteLink").setAttribute("aria-expanded",false);
+ const last=[...document.querySelectorAll(".track")].pop();last.scrollIntoView({block:"nearest"})};
+addTrack();
+function step(n){$("#p1").classList.toggle("hide",n!=1);$("#p2").classList.toggle("hide",n!=2);$("#s1").classList.toggle("on",n==1);$("#s2").classList.toggle("on",n==2);scrollTo(0,0)}
+// PREVIEW ONLY: leave false in the live file. When true, Next is always clickable.
+const PREVIEW_SKIP_REQUIRED=false;
+const reqOK=()=>$("#next").disabled=!PREVIEW_SKIP_REQUIRED&&![...document.querySelectorAll("#album input[required]")].every(i=>i.value.trim());
+document.querySelectorAll("#album input").forEach(i=>i.addEventListener("input",reqOK));reqOK();
+$("#next").onclick=()=>{const b=PREVIEW_SKIP_REQUIRED?null:[...document.querySelectorAll("#album input[required]")].find(i=>!i.value.trim());if(b){b.focus();b.reportValidity&&0;b.style.borderColor="#dc2626";return}step(2)};
+$("#back").onclick=()=>step(1);
+const ENDPOINT="https://script.google.com/macros/s/AKfycbzqyb68b1x59gIWGXtVu3vAtdCfdtiSDmCbbDvJVJLJ-VXM-dMn7tIOa0I--g_i9CwK/exec";
+const esc=v=>/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
+$("#dl").onclick=()=>{
+ const err=$("#err");err.style.display="none";
+ const bad=[...document.querySelectorAll("input[required]")].find(i=>!i.value.trim());
+ if(bad){bad.scrollIntoView({block:"center"});bad.focus();err.textContent="Please Fill In The Fields Marked *.";err.style.display="block";return}
+ const al={};document.querySelectorAll("#album [data-f],#albumMore [data-f]").forEach(e=>al[e.dataset.f]=getv(e));
+ const rows=[...document.querySelectorAll(".track")].map((t,i)=>{
+  const r={...al,"Track sequence":i+1,"Volume number":1};
+  t.querySelectorAll("[data-f]").forEach(e=>{const f=e.dataset.f,v=getv(e);if(!e.closest(".wrow")&&true)r[f]=v});
+  const rows=[...t.querySelectorAll(".wrow")].map(w=>{const o={};w.querySelectorAll("[data-f]").forEach(e=>o[e.dataset.f]=getv(e));return o});
+  ["Composer","Lyricist"].forEach(f=>r[f]=rows.map(o=>o[f]).filter(Boolean).join("|"));
+  const wp=rows.filter(o=>o.Writer||o.Publisher);
+  // Writer and Publisher are paired by position; keep a blank slot where one side is missing so names never pair wrongly
+  ["Writer","Publisher"].forEach(f=>r[f]=wp.map(o=>o[f]).join("|"));
+  if(!r["Track primary artists"])r["Track primary artists"]=al["Primary artists"];
+  if(!r["Track main genre"])r["Track main genre"]=al["Main genre"];
+  return HEAD.map(h=>String(r[h]??""))});
+ const st=$("#status"),b=$("#dl");b.disabled=true;st.textContent="Sending…";
+ fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({rows:rows})})
+ .then(()=>{document.querySelector(".wrap").innerHTML='<div class="card" style="text-align:center;padding:60px 20px"><h2>Thank You!</h2><p>Your Release Metadata Has Been Submitted.</p></div>'})
+ .catch(()=>{b.disabled=false;st.textContent="Sorry, Something Went Wrong. Please Try Again."});};
+</script><script>
+(function(){function h(){try{parent.postMessage({artistFormHeight:document.documentElement.scrollHeight},"*")}catch(e){}}
+addEventListener("load",h);addEventListener("resize",h);
+new MutationObserver(h).observe(document.body,{childList:true,subtree:true,attributes:true});setInterval(h,700)})();
+</script>
+</body></html>
